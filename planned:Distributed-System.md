@@ -15,4 +15,5 @@ This page is about some notes for a future distributed implementation
 <br />
 <br />
 notes
+
 * number of concepts and number of beliefs must be below maximum for node, node has to transfer concepts to nodes which have free storage

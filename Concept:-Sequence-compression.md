@@ -37,5 +37,9 @@ it then can clearly perceive n (A, B, IS, D) as ((A, B), IS, D) because (#0, IS,
 the same selection can't be made if only complexity is considered among the candidates<br />
 only the information theoretic aspects matter for this compression, (candidates with a higher cnt encode something which needs less bits than something which is encoded with something with a lower cnt)<br />
 while the "term complexity" ignores this consideration completely<br />
+# Properties of the process
+* runs under AIKR
+* latency to compress is relativly low on current machines
+* finds good enough compressions for current small scale experiments
 # References
 [Universal Artificial Intelligence](http://www.hutter1.net/ai/uaibook.htm) - Hutters assumption is that "better compressors lead to AGI", related to this work because this is a compressor with a information theoretic motivation

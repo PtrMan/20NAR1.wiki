@@ -6,6 +6,9 @@ not supported:
 * shorthands for sets and Statements, ex: `<a }-> b>`, `<a --[ b>`, `<a }-[ b>`
 
 grammar:<br />
+inheritance+similarity: `<a --> b>` `<a <-> b>`<br />
+predictive implication: `<a =/> b>`<br />
+<br />
 products: `(a*b)` <br />
 sequence: `(a,b)` <br />
 sets: `[a b]` `{a}` <br />

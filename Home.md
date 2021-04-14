@@ -1,1 +1,1 @@
-Welcome to the 20NAR1 wiki!
+See on the right side bar for pages which were written!

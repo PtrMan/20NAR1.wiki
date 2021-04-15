@@ -1,4 +1,4 @@
-TODO< link to wiki of 19NAR2 because the same rules are also implemented here >
+Rules from 19NAR2 are all implemented [[19NAR2 wiki]](https://github.com/PtrMan/19NAR2/wiki/NAL-Rules)
 
 # procedural
 ## neg ded

@@ -1,5 +1,12 @@
 A rough roadmap of the development:
 
+* implement more handcrafted environments
+* implement environment generator to test generality+genercity better
+* add NLU channel
+* write "logical induction" module which uses Sentences to store the truth+term
+
+# TODO BIG
+
 * _importance mid_ add a meta-rule based deriver engine<br />
   ex:<br />
   `<((<$a-->#b>,<#b-->$c>,<$a-->$c>)*DED) --> METARULE>. M` (note the M flag which indicates that it is a meta rule, sentence has special handling such as disabled inference, disabled forgetting, etc.<br />

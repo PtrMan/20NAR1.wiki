@@ -10,11 +10,11 @@ justification: We need a way to propagate neg-goals so that the agent avoids the
 example: if we have `X =/> --alive.` and goal is `alive! :|:` then we shouldn't do `X`<br />
 implementation status: implemented in master<br />
 <br />
-`a =/> b`.
-`--b`!
-|-ded
-`--a!`
-justification: We need to propagate neg goals
+`a =/> b`.<br />
+`--b`!<br />
+|-ded<br />
+`--a!`<br />
+justification: We need to propagate neg goals<br />
 implementation status: not yet implemented<br />
 
 ## revision

@@ -12,7 +12,7 @@ implementation status: implemented in master<br />
 <br />
 `a =/> b`.<br />
 `--b`!<br />
-|-ded if conf of =/> is > 0.5 <br />
+|-ded if freq of =/> is > 0.5 <br />
 `--a!`<br />
 justification: "if a follows from b and we don't want b then we don't want a"     We need to propagate neg goals<br />
 implementation status: not yet implemented<br />

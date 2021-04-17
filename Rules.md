@@ -2,7 +2,7 @@ Rules from 19NAR2 are all implemented [[19NAR2 wiki]](https://github.com/PtrMan/
 
 # procedural
 ## ded
-This is a revised ded function different than the one used in Pei's theory. Reason is, because the derived goal isn't valid without the condition, see [[memo]](https://gist.github.com/PtrMan/dc47200d4d7be18b0ed63705c3575d29)
+This is a revised ded function different than the one used in Pei's theory. Reason is, because the derived goal isn't valid without the condition, see [[memo]](https://gist.github.com/PtrMan/dc47200d4d7be18b0ed63705c3575d29)<br /><br />
 `a =/> b.`<br />
 `b!`<br />
 |-ded **if freq of =/> is > 0.5** <br />

@@ -4,7 +4,7 @@ Rules from 19NAR2 are all implemented [[19NAR2 wiki]](https://github.com/PtrMan/
 ## neg ded
 `a =/> --b.`<br />
 `b!`<br />
-|-<br />
+|-ded **if conf of =/> is > 0.5** <br />
 `--a.`
 justification: We need a way to propagate neg-goals so that the agent avoids these situations.<br />
 example: if we have `X =/> --alive.` and goal is `alive! :|:` then we shouldn't do `X`<br />
@@ -12,7 +12,7 @@ implementation status: implemented in master<br />
 <br />
 `a =/> b`.<br />
 `--b`!<br />
-|-ded<br />
+|-ded if conf of =/> is > 0.5 <br />
 `--a!`<br />
 justification: "if a follows from b and we don't want b then we don't want a"     We need to propagate neg goals<br />
 implementation status: not yet implemented<br />

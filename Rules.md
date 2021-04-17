@@ -14,7 +14,7 @@ implementation status: implemented in master<br />
 `--b`!<br />
 |-ded<br />
 `--a!`<br />
-justification: We need to propagate neg goals<br />
+justification: "if a follows from b and we don't want b then we don't want a"     We need to propagate neg goals<br />
 implementation status: not yet implemented<br />
 
 ## revision

@@ -7,6 +7,11 @@ This is a revised ded function different than the one used in Pei's theory. Reas
 `b!`<br />
 |-ded if freq of =/> is > 0.5 <br />
 `a!`
+<br /><br />
+`a =/> b.`<br />
+`--b!`<br />
+|-ded if freq of =/> is > 0.5 <br />
+`--a!`
 
 ## neg ded
 `a =/> --b.`<br />

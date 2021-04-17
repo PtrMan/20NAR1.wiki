@@ -17,6 +17,7 @@ implementation status: implemented in master<br />
 `a!`<br />
 justification: "if a follows from b and we don't want b then we don't want a"     We need to propagate neg goals<br />
 implementation status: not yet implemented<br />
+note: we have to negate premise if premise is neg<br />
 
 ## revision
 **case pos+pos or neg+neg**<br />

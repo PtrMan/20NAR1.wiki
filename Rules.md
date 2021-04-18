@@ -1,4 +1,10 @@
-Rules from 19NAR2 are all implemented [[19NAR2 wiki]](https://github.com/PtrMan/19NAR2/wiki/NAL-Rules)
+Rules from 19NAR2 need to be modified [[19NAR2 wiki]](https://github.com/PtrMan/19NAR2/wiki/NAL-Rules)
+
+<br />
+`a =/> b`.<br />
+`b`!<br />
+|-f_missing=(1-(1-f1)*f2, (1-f1)*f2*c1*c2)        if b.freq < 0.5 f_missing else f_ded
+`a!`<br />
 
 # procedural
 
@@ -9,15 +15,15 @@ Rules from 19NAR2 are all implemented [[19NAR2 wiki]](https://github.com/PtrMan/
 `--a!`
 justification: We need a way to propagate neg-goals so that the agent avoids these situations.<br />
 example: if we have `X =/> --alive.` and goal is `alive! :|:` then we shouldn't do `X`<br />
-implementation status: implemented in master<br />
-<br />
-`a =/> b`.<br />
-`b`!<br />
-|-f_missing=(1-(1-f1)*f2, (1-f1)*f2*c1*c2)        if b.freq < 0.5 f_missing else f_ded
-`a!`<br />
-justification: "if a follows from b and we don't want b then we don't want a"     We need to propagate neg goals<br />
-implementation status: not yet implemented<br />
-note: we have to negate premise if premise is neg<br />
+implementation status: implemented in master<br /><br />
+a =/> b.
+--b!
+|-ded if freq of =/> is > 0.5
+--a!
+justification: "if a follows from b and we don't want b then we don't want a" We need to propagate neg goals
+implementation status: not yet implemented
+
+
 
 ## revision
 **case pos+pos or neg+neg**<br />

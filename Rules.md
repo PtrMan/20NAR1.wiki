@@ -12,7 +12,7 @@ Rules from 19NAR2 need to be modified [[19NAR2 wiki]](https://github.com/PtrMan/
 `a =/> --b.`<br />
 `b!`<br />
 |-ded **if freq of =/> is > 0.5** <br />
-`--a!`
+`--a!`<br />
 justification: We need a way to propagate neg-goals so that the agent avoids these situations.<br />
 example: if we have `X =/> --alive.` and goal is `alive! :|:` then we shouldn't do `X`<br />
 implementation status: implemented in master<br /><br />

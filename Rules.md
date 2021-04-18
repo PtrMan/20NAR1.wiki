@@ -3,12 +3,12 @@ Rules from 19NAR2 need to be modified [[19NAR2 wiki]](https://github.com/PtrMan/
 <br />
 `a =/> b`.<br />
 `b`!<br />
-|-f_missing=(1-(1-f1)*f2, (1-f1)*f2*c1*c2)        if b.freq < 0.5 f_missing else f_ded<br />
+|- f_missing=(1-(1-f1)*f2, (1-f1)*f2*c1*c2)        if b.freq < 0.5 f_missing else f_ded<br />
 `a!`<br />
 <br /><br />
 `a =/> --b`.<br />
 `--b`!<br />
-|-f_missing=(1-(1-f1)*f2, (1-f1)*f2*c1*c2)        if b.freq < 0.5 f_missing else f_ded<br />
+|- f_missing=(1-(1-f1)*f2, (1-f1)*f2*c1*c2)        if b.freq < 0.5 f_missing else f_ded<br />
 `a!`<br />
 <br /><br />
 

@@ -1,4 +1,9 @@
+# IMPORTANT
+rules are unnecessary, because NAL theory covers all cases.
+# RULES
+
 Rules from 19NAR2 need to be modified [[19NAR2 wiki]](https://github.com/PtrMan/19NAR2/wiki/NAL-Rules)
+
 
 # causality
 <br />

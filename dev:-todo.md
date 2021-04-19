@@ -3,6 +3,7 @@
   * verbose messages of derivations to user if enabled, so user can see derivations in shell
   * add command to enabled/disable verbose messages
   * run script which enables the verbose messages at the beginning of the shell
+* BUG mid decision making is broken because special case when using conf for neg goals is not implemented!
 
 # TODO BIG
 

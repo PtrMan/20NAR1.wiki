@@ -1,5 +1,7 @@
 # TODO
-* BUG mid decision making is broken because special case when using conf for neg goals is not implemented!
+* FEATURE high: add evidence based on ops by op.evi, so we don't need a global evidence hack to play TTT anymore!
+* BUG mid decision making: decision making is broken because special case when using conf for neg goals is not implemented!
+* BUG mid *logic*: revision: revise if they don't overlap or choose by highest conf if overlap is detected: TODO< search reference in papers and document >
 * add to shell:
   * verbose messages of derivations to user if enabled, so user can see derivations in shell
   * add command to enabled/disable verbose messages

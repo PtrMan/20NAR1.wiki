@@ -12,6 +12,7 @@
 
 # TODO BIG
 
+* _importance mid_ deriver: unify procedural and declarative deriver to use declarative knowledge for procedural stuff. Invoke procedural/deklarative deriver in procedural planner
 * _importance mid_ add a meta-rule based deriver engine<br />
   ex:<br />
   `<((<$a-->#b>,<#b-->$c>,<$a-->$c>)*DED) --> METARULE>. M` (note the M flag which indicates that it is a meta rule, sentence has special handling such as disabled inference, disabled forgetting, etc.<br />

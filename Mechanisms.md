@@ -3,6 +3,7 @@ All organized by responsibility (where is it used)
 
 mechanism name | responsibility | description
 --|--|--
+FIFO sequencer | _perception_ | combines perceived events to compounds by storing events in a FIFO datastructure and sampling from the FIFO by some policy [ONA]  
 Anticipation | _procedural_ | Anticipation is a mechanism to collect negativeevidence for procedural knowledge
 Motor babbling | _procedural_ | the agent has to be able to gather information on what happens when it is invoking operators when a given precondition is observed.  This is done with motor babbling, which is a mechanism which picks a random operator after a precondition was observed.  The effects are recorded and may be used for realizing particular matching goals
 Decision making | _procedural_ | decision making is realized with the decision rule. The decision is made by calling the op of the seq if the expectation is above the decision threshold

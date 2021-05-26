@@ -1,5 +1,6 @@
 A rough roadmap of the development:
 
+* add Vision framework
 * implement more handcrafted environments
 * implement environment generator to test generality+genercity better
 * add NLU channel

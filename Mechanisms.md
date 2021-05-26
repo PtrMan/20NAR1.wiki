@@ -22,6 +22,7 @@ TODO
 ## retrieve
 TODO
 # Mechanisms
+This chapter discusses various mechanisms which aren't directly related to "memory control" or "attention control".
 ## FIFO sequencer
 A FIFO stores events ordered by time. <br />
 A simple implementation is to assign each timestep a _item_, where a _item_ is a container for events in the form as sentences with the same occurence time.<br />

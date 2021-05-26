@@ -16,7 +16,8 @@ Predictive decision making | _procedural_ | Predictive  decision  making  is dec
 # Memory control
 This section is discussion how the mechanisms to store knowledge, access knowledge and to keep the memory under AIKR are working.
 ## Concepts
-TODO
+Concepts themself are stores as a Map of Concept adressed by key, where the key is a term.<br />
+*AIKR*: a policy has to throw out the concepts over the number of stored concepts which have the lowest usefulness
 ## store
 TODO
 ## retrieve

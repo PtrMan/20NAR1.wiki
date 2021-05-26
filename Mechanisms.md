@@ -30,7 +30,7 @@ The effects are recorded (into the FIFO sequencer) and may be used for realizing
 
 Pseudocode for selecting operator(is triggered when a cycle happens):
 >if random_float_between_0_and_1() < motorbabble_chance:
->   # we are here when we have to select a operation to babble
->   selidx = random_int(0, operators.len()) # select random operator
->   selop = operators[selidx] # select operator
->   execute_op_and_Record(selop) # execute the operation and record the event to the FIFO
+>   \# we are here when we have to select a operation to babble
+>   selidx = random_int(0, operators.len()) \# select random operator
+>   selop = operators[selidx] \# select operator
+>   execute_op_and_Record(selop) \# execute the operation and record the event to the FIFO

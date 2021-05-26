@@ -22,3 +22,15 @@ The length of the FIFO is limited to stay under AIKR. This implies that _item_ s
 **sampling**:<br />
 Events have to be sampled by some policy to provide the premises for a derivation.<br />
 A simple implementation may sample events `A`, `B`, `C` in this order by occurence time and all with different occurrence time from the FIFO and build/derive `(A, B) =/> C` from it. One possible constraint is to check that `B` is an op. This ensures that the derived predictive implication `=/>` is only "actionable".
+
+# Motor babbling
+The agent has to be able to gather information on what happens when it is invoking operators when a given precondition is observed.
+This is done with motor babbling, which is a mechanism which picks a random operator after a precondition was observed.
+The effects are recorded (into the FIFO sequencer) and may be used for realizing particular matching goals.
+
+Pseudocode for selecting operator(is triggered when a cycle happens):
+>if random_float_between_0_and_1() < motorbabble_chance:
+>   # we are here when we have to select a operation to babble
+>   selidx = random_int(0, operators.len()) # select random operator
+>   selop = operators[selidx] # select operator
+>   execute_op_and_Record(selop) # execute the operation and record the event to the FIFO

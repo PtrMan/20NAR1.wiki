@@ -7,9 +7,9 @@ FIFO sequencer | _perception_ | combines perceived events to compounds by storin
 Anticipation | _procedural_ | Anticipation is a mechanism to collect negativeevidence for procedural knowledge
 Motor babbling | _procedural_ | the agent has to be able to gather information on what happens when it is invoking operators when a given precondition is observed.  This is done with motor babbling, which is a mechanism which picks a random operator after a precondition was observed.  The effects are recorded and may be used for realizing particular matching goals
 Decision making | _procedural_ | decision making is realized with the decision rule. The decision is made by calling the op of the seq if the expectation is above the decision threshold
-arg max item_usefulness | _attention_ | select item from set of items by max usefulness (is a form of maximal utility selection), remove the selected item from the set
 Predictive decision making | _procedural_ | Predictive  decision  making  is decision making which is invoked when doing a prediction which ”hits” a(derived) goal.  Checking for a hit of a derived goal may be implemented with  a  hashtable  lookup.   It  is  currently  implemented  with  a  scan  of  a table of all goals to keep the complexity of the implementation down.
-
+arg max item_usefulness | _attention_ | select item from set of items by max usefulness (is a form of maximal utility selection), remove the selected item from the set
+arg mass item_usefulness | _attention_ (legacy) | select item from set of items by distribution of usefulness. Is called a "bag" in the "OpenNARS for research" project
 
 
 
